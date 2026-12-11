@@ -1,5 +1,11 @@
 # Changelog
 
+### 2.34.3.20261211
+* Minimal set of packages installed using Amazon Linux 2 container image version: 2.0.20261210.0
+
+### 3.5.14
+* Minimal set of packages installed using Amazon Linux 2023 container image version: 2023.12.20261211.0
+
 ### 2.34.3.20261210
 * Minimal set of packages installed using Amazon Linux 2 container image version: 2.0.20261209.0
 
