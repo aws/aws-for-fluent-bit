@@ -1,5 +1,13 @@
 # Changelog
 
+### 2.34.3.20261214
+* Minimal set of packages installed using Amazon Linux 2 container image version: 2.0.20261211.0
+* enhancement: update fluent-bit version to 5.2.1 [#1253](https://github.com/aws/aws-for-fluent-bit/pull/1253)
+
+### 3.6.0
+* Minimal set of packages installed using Amazon Linux 2023 container image version: 2023.12.20261211.0
+* enhancement: update fluent-bit version to 5.2.1 [#1253](https://github.com/aws/aws-for-fluent-bit/pull/1253)
+
 ### 2.34.3.20261210
 * Minimal set of packages installed using Amazon Linux 2 container image version: 2.0.20261209.0
 
