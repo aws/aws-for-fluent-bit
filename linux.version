@@ -2,8 +2,8 @@
   {
     "linux": {
       "major-version": "2",
-      "version": "2.34.3.20261222",
-      "release-version": "2.34.3.20261222",
+      "version": "2.34.3.20261224",
+      "release-version": "2.34.3.20261224",
       "latest": "true",
       "build": "1",
       "fluent-bit": "1.9.10",
@@ -12,7 +12,7 @@
       "firehose-plugin": "v1.7.3",
       "cloudwatch-plugin": "v1.9.5",
       "al-tag": "2",
-      "os-digest": "sha256:954c23e571f6205962fc52170401a86227cfb36f0e0959f285ea29e3b45dd245",
+      "os-digest": "sha256:1602a9cf792f1e4cab61c92f1a0355b51d1be648c662f109ddb925950e4cea7e",
       "flb-repository": "https://github.com/amazon-contributing/upstream-to-fluent-bit.git",
       "publish": "true"
     }
@@ -32,7 +32,7 @@
       "al-tag": "2023",
       "os-digest": "sha256:9e9af0f7601231ecd771b27e649d6a6e857f3b527d269950c648cc5eaf4cfa1f",
       "flb-repository": "https://github.com/fluent/fluent-bit.git",
-      "publish": "true"
+      "publish": "false"
     }
   }
 ]
